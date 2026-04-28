@@ -1,4 +1,4 @@
-# Claude Desktop 1.4758.0.0 汉化一键补丁
+# claude-desktop win版汉化补丁
 
 这是一个面向 `Claude Desktop 1.4758.0.0` 的单版本汉化补丁。普通用户只需要：下载、解压、双击、完成。
 
